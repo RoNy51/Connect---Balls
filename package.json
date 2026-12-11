@@ -1,0 +1,12 @@
+{
+  "name": "connect-balls",
+  "version": "1.0.0",
+  "description": "Connect the Balls - free-form line puzzle built with Phaser 3, ready for HTML5 game portals.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  }
+}
